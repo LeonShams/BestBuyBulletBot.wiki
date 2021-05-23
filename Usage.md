@@ -1,5 +1,3 @@
-# Usage
-
 To start the bot just enter the following in your shell
 
 ```bash
